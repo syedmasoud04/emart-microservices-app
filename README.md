@@ -48,3 +48,6 @@ The application follows a **microservice architecture**:
    ```bash
    git clone https://github.com/syedmasoud04/emart-microservices-app.git
    cd emart-microservices-app
+## DevOps Practice
+
+- Practicing Git branching, commits, and pull requests.
